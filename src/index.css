@@ -1,0 +1,10 @@
+body, html, root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    /* background: radial-gradient(circle, #ff623b, #ffbc89); */
+    background: linear-gradient(to bottom, #ff724f, #feb47b);
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
